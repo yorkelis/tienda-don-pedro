@@ -1,0 +1,85 @@
+[33mcommit 41cfb2d255c20282d372efc8f05faae5b73ae991[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mprecio-leche[m[33m)[m
+Merge: a54cedc de75556
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Thu Dec 3 20:44:47 2026 -0500
+
+    Resolver conflicto aceptando cambio entrante
+
+[33mcommit a54cedc95e1b638746dfe64dbb7cdeebfe340555[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Thu Dec 3 20:41:34 2026 -0500
+
+    Cambiar el precio de la leche a 5.000
+
+[33mcommit de7555649358546890ffbfb16ac7b34093b27d87[m[33m ([m[1;32motro-precio-leche[m[33m)[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Thu Dec 3 20:30:57 2026 -0500
+
+    Cambiar precio de la leche a 6000
+
+[33mcommit 0379fb897cf0bce81cc1944eeb868775c3a8e82a[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Thu Dec 3 20:19:31 2026 -0500
+
+    Actualizar precio de la  leche
+
+[33mcommit 79c68a763c551b629d60e1acdf805c6dab0905ef[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/domicilios[m[33m, [m[1;32mmain[m[33m)[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Thu Dec 3 19:24:33 2026 -0500
+
+    agrega precios de domicilios
+
+[33mcommit 97c9e934fb02611d7c7e47cf3bdc864039da2b82[m
+Merge: 3e9f90c ff5e74a
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 19:08:04 2026 -0500
+
+    resuelve el conflicto del precio del pan
+
+[33mcommit ff5e74a0abbf5c0e328b0a18f985407c525e9d3e[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 19:04:02 2026 -0500
+
+    pan en promocion
+
+[33mcommit 3e9f90c3cb109bfbf1b88128c11b43f8aae57fd5[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 19:01:13 2026 -0500
+
+    sube el precio del pan
+
+[33mcommit 213beeef23764eaebb63e0306f300eed5a96230f[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 18:55:24 2026 -0500
+
+    descuentos para clientes frecuentes
+
+[33mcommit ce374b513a4f148f1ab1b5f9ffe60fa5bb61ebad[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 18:41:43 2026 -0500
+
+    Eliminar pedidos.txt
+
+[33mcommit 530df7b5eb99c9e86b9a119e20b89cba5f90dcbf[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 18:35:22 2026 -0500
+
+    Don pedro ya no joda
+
+[33mcommit 10e0979a128df09ff585aca55b25bf76680b9432[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 18:32:40 2026 -0500
+
+    nuevo cliente
+
+[33mcommit 3842ee4c6e81d549d430456886977e895433c714[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 18:24:53 2026 -0500
+
+    actualiza el precio de la leche
+
+[33mcommit bf08ea36aeca57f9a0731575ac3e164d5cb73448[m
+Author: Yorkelys <cardenasyorkelis@gmail.com>
+Date:   Wed Dec 2 18:22:48 2026 -0500
+
+    agrega arroz a los productos
